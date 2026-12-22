@@ -1,0 +1,15 @@
+{
+  "name": "Ubuntu Desktop",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postStartCommand": "docker compose up -d",
+  "forwardPorts":,
+  "portsAttributes": {
+    "3000": {
+      "label": "Ubuntu Desktop",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
